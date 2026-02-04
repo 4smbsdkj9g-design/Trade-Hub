@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TradeHub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#0b1324;color:#fff}
+    a{text-decoration:none;color:inherit}
+
+    /* NAVBAR */
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 60px;background:linear-gradient(180deg,#0c1730,#0b1324)}
+    .logo{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:600}
+    .logo span{background:#f4c10f;color:#000;border-radius:10px;padding:6px 12px;font-weight:700}
+    nav ul{display:flex;gap:30px;list-style:none}
+    nav ul li{opacity:.85}
+    .btn-primary{background:#f4c10f;color:#000;padding:12px 22px;border-radius:14px;font-weight:600}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;padding:80px 60px}
+    .badge{display:inline-block;background:#111b33;color:#f4c10f;padding:8px 16px;border-radius:20px;font-size:14px;margin-bottom:25px}
+    .hero h1{font-size:56px;line-height:1.2;margin-bottom:20px}
+    .hero h1 span{color:#f4c10f}
+    .hero p{opacity:.8;max-width:520px;margin-bottom:30px}
+    .hero-buttons{display:flex;gap:20px}
+    .btn-outline{border:1px solid #2a355c;padding:12px 22px;border-radius:14px}
+
+    /* FEATURES */
+    .features{display:flex;gap:30px;margin-top:50px;opacity:.9;font-size:14px}
+    .features div{display:flex;align-items:center;gap:8px}
+
+    /* CARDS */
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:30px}
+    .card{background:linear-gradient(180deg,#151f3a,#0f1730);border-radius:22px;padding:35px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+    .icon{width:60px;height:60px;border-radius:16px;background:linear-gradient(180deg,#3a3f5a,#1d223f);display:flex;align-items:center;justify-content:center;font-size:26px}
+    .card h3{margin-top:20px;font-size:18px}
+    .card p{opacity:.7;font-size:14px}
+
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      header{padding:20px}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><span>T</span>TradeHub</div>
+  <nav>
+    <ul>
+      <li>Home</li>
+      <li>Products</li>
+      <li>About</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+  <a href="#" class="btn-primary">Get Started</a>
+</header>
+
+<section class="hero">
+  <div>
+    <div class="badge">✔ Trusted by 500+ businesses worldwide</div>
+    <h1>Your Global Partner in <span>Premium Trading</span></h1>
+    <p>We connect businesses with quality products worldwide. From premium footwear to fashion apparel, we trade it all with reliability and excellence.</p>
+    <div class="hero-buttons">
+      <a class="btn-primary" href="#">Explore Products →</a>
+      <a class="btn-outline" href="#">Contact Us</a>
+    </div>
+
+    <div class="features">
+      <div>🌍 50+ Countries</div>
+      <div>🔒 Secure Trading</div>
+      <div>📈 10+ Years Experience</div>
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">👟</div>
+      <h3>Premium Shoes</h3>
+      <p>Global brands</p>
+    </div>
+    <div class="card">
+      <div class="icon">👕</div>
+      <h3>Fashion Apparel</h3>
+      <p>Quality textiles</p>
+    </div>
+    <div class="card">
+      <div class="icon">⌚</div>
+      <h3>Accessories</h3>
+      <p>Premium goods</p>
+    </div>
+    <div class="card">
+      <div class="icon">🎒</div>
+      <h3>Bags & More</h3>
+      <p>Luxury collections</p>
+    </div>
+  </div>
+</section>
+
+<section class="trade">
+  <div class="trade-header">
+    <span>WHAT WE TRADE</span>
+    <h2>Premium Products, Global Reach</h2>
+    <p>We specialize in trading a diverse range of high-quality products, connecting manufacturers with retailers worldwide.</p>
+  </div>
+
+  <div class="trade-cards">
+    <div class="trade-card">
+      <div class="trade-icon">👟</div>
+      <h3>Footwear</h3>
+      <p>Premium sneakers, boots, and formal shoes from top global brands</p>
+      <a href="#">Learn More →</a>
+    </div>
+
+    <div class="trade-card">
+      <div class="trade-icon">👕</div>
+      <h3>T-Shirts & Apparel</h3>
+      <p>Quality cotton and blended fabric clothing for all seasons</p>
+      <a href="#">Learn More →</a>
+    </div>
+
+    <div class="trade-card">
+      <div class="trade-icon">⌚</div>
+      <h3>Accessories</h3>
+      <p>Watches, bags, belts, and fashion accessories in bulk</p>
+      <a href="#">Learn More →</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.trade{background:#f9f8f5;color:#0b1324;padding:90px 60px}
+.trade-header{text-align:center;max-width:700px;margin:0 auto 60px}
+.trade-header span{color:#f4c10f;font-weight:600;font-size:14px;letter-spacing:2px}
+.trade-header h2{font-size:42px;margin:15px 0}
+.trade-header p{opacity:.75}
+.trade-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.trade-card{background:#fff;border-radius:24px;padding:35px;box-shadow:0 15px 40px rgba(0,0,0,.08)}
+.trade-icon{width:64px;height:64px;border-radius:18px;background:#f2f2f2;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px}
+.trade-card h3{margin-bottom:10px}
+.trade-card p{opacity:.7;margin-bottom:25px}
+.trade-card a{font-weight:600;color:#0b1324}
+@media(max-width:900px){.trade-cards{grid-template-columns:1fr}}
+</style>
+
+<section class="why">
+  <div class="why-left">
+    <span class="why-badge">WHY CHOOSE US</span>
+    <h2>Your Trusted Trading Partner<br>Since 2014</h2>
+    <p>With over a decade of experience in international trading, we've built a reputation for reliability, quality, and exceptional service. Our comprehensive network ensures your products reach their destination safely and on time.</p>
+
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="why-icon">🌍</div>
+        <div>
+          <h4>Global Network</h4>
+          <p>Access to suppliers and buyers across 50+ countries for seamless international trade.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">🛡️</div>
+        <div>
+          <h4>Quality Assurance</h4>
+          <p>Rigorous quality checks ensure every product meets international standards.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">🚚</div>
+        <div>
+          <h4>Reliable Logistics</h4>
+          <p>Efficient shipping and delivery with real-time tracking worldwide.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">🤝</div>
+        <div>
+          <h4>Trusted Partnerships</h4>
+          <p>Long-term relationships built on transparency, trust, and mutual growth.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="why-right">
+    <div class="why-box">
+      <div class="why-box-item">
+        <span>👤</span>
+        <div>
+          <h4>Dedicated Support</h4>
+          <p>Expert team available 24/7 to assist with all your trading needs.</p>
+        </div>
+      </div>
+      <div class="why-box-item">
+        <span>✔️</span>
+        <div>
+          <h4>Competitive Pricing</h4>
+          <p>Best market rates with flexible payment terms for bulk orders.</p>
+        </div>
+      </div>
+      <div class="why-cta">Ready to start trading? <a href="#">Contact us today</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.why{display:grid;grid-template-columns:1.3fr 1fr;gap:60px;padding:100px 60px;background:#fff;color:#0b1324}
+.why-badge{color:#f4c10f;font-weight:600;letter-spacing:2px;font-size:14px}
+.why-left h2{font-size:46px;margin:15px 0 20px}
+.why-left p{opacity:.75;max-width:650px}
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;margin-top:40px}
+.why-item{display:flex;gap:15px}
+.why-icon{width:44px;height:44px;border-radius:50%;background:#f4c10f;display:flex;align-items:center;justify-content:center}
+.why-item h4{margin-bottom:6px}
+.why-item p{font-size:14px;opacity:.75}
+
+.why-right{display:flex;align-items:center}
+.why-box{background:linear-gradient(180deg,#0c1730,#0b1324);border-radius:28px;padding:40px;color:#fff;width:100%}
+.why-box-item{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.05);padding:18px;border-radius:18px;margin-bottom:20px}
+.why-box-item span{font-size:24px}
+.why-box-item p{opacity:.75;font-size:14px}
+.why-cta{text-align:center;margin-top:30px;font-weight:500}
+.why-cta a{color:#f4c10f;font-weight:600}
+
+@media(max-width:900px){
+  .why{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+}
+</style>
+
+</body>
+</html>
